@@ -1,12 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-07-08T16:13:47+00:00",
-      "checked": 50,
-      "updated": 36,
-      "expired": 75
-    },
-    {
       "at": "2026-07-09T05:35:34+00:00",
       "checked": 30,
       "updated": 16,
@@ -299,6 +293,12 @@
       "checked": 50,
       "updated": 0,
       "expired": 14
+    },
+    {
+      "at": "2026-12-16T19:09:54+00:00",
+      "checked": 50,
+      "updated": 0,
+      "expired": 11
     }
   ]
 }
