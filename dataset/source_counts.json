@@ -47,7 +47,7 @@
   "AOMORI": 853,
   "YAMAGATA": 118,
   "YAMAGUCHI": 9,
-  "MIYAGI": 248,
+  "MIYAGI": 247,
   "NARA": 799,
   "KYOTO_EBID": 421,
   "KAGAWA_EBID": 680,
@@ -56,7 +56,7 @@
   "YAMAGATA_EBID": 540,
   "TOCHIGI_EBID": 772,
   "KANAGAWA": 199,
-  "IBARAKI": 78
+  "IBARAKI": 66
  },
- "total": 42085
+ "total": 42072
 }
